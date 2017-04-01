@@ -68,4 +68,4 @@ Since version 2, Zune Minesweeper has supported custom skins. To add a custom sk
 * top.png (240x56)
 5. See above for instructions on adding your skin to the game. If you would like to distribute your skin, zip up your skin's folder and distribute the .zip file.
 
-For instructions on adding a skin in the obsolete [Version 2.0](../releases/tag/v2.0), see [here](http://www.codeplex.com/ZuneMinesweeper/Wiki/View.aspx?title=custom%20skins&version=7).
+For instructions on adding a skin in the obsolete [Version 2.0](../releases/tag/v2.0), see [here](Custom-skins-\(pre-2.1\)).
