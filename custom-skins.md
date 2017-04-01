@@ -1,16 +1,16 @@
 Since version 2, Zune Minesweeper has supported custom skins. To add a custom skin of your own, follow these instructions.
 
 # Adding a Skin
-# Open the Zune Minesweeper solution in Visual C# and go to the solution explorer.
-# Drag the folder that includes the skin and drop it into the "Content" folder of the "Minesweeper" project.
-# Now, to include this skin in the game on your Zune, click on "Build > Deploy Minesweeper". The skin will now be included in the game, and you can select it by going to the options menu.
+1. Open the Zune Minesweeper solution in Visual C# and go to the solution explorer.
+2. Drag the folder that includes the skin and drop it into the "Content" folder of the "Minesweeper" project.
+3. Now, to include this skin in the game on your Zune, click on "Build > Deploy Minesweeper". The skin will now be included in the game, and you can select it by going to the options menu.
 
 # Creating a Skin
-# Pick a name for your skin. Create a folder with this name. Inside this folder, create new folders with the following names: "Borders", "Faces", "Menu", "Numbers", and "Tiles".
-# You now need to make the images for your skin. All images should be in the .png format. For examples of the images, look at one of the skins included with the Zune Minesweeper release; your images should be the same size and in the same location of the skin folder as the images of the included skins.
-# Once you have finished your files, you need to create the skinfo file. Open the Skinfo Creator application, available for download [release:here](15134). Fill out the information and create your skinfo.xml file. The skinfo file must be added to your skin's main folder.
+1. Pick a name for your skin. Create a folder with this name. Inside this folder, create new folders with the following names: "Borders", "Faces", "Menu", "Numbers", and "Tiles".
+2. You now need to make the images for your skin. All images should be in the .png format. For examples of the images, look at one of the skins included with the Zune Minesweeper release; your images should be the same size and in the same location of the skin folder as the images of the included skins.
+3. Once you have finished your files, you need to create the skinfo file. Open the Skinfo Creator application, available for download [release:here](15134). Fill out the information and create your skinfo.xml file. The skinfo file must be added to your skin's main folder.
 ![](Screenshots/skinfo_creator.png)
-# Your skin's folder should include the following files and folders:
+4. Your skin's folder should include the following files and folders:
 * **Borders/**
 	* B.png (16x8)
 	* BL.png (8x8)
@@ -66,6 +66,6 @@ Since version 2, Zune Minesweeper has supported custom skins. To add a custom sk
 * select.png (16x16)
 * skinfo.xml
 * top.png (240x56)
-# See above for instructions on adding your skin to the game. If you would like to distribute your skin, zip up your skin's folder and distribute the .zip file. 
+5. See above for instructions on adding your skin to the game. If you would like to distribute your skin, zip up your skin's folder and distribute the .zip file. 
 
 For instructions on adding a skin in the obsolete [release:Version 2.0](15030), see [here](http://www.codeplex.com/ZuneMinesweeper/Wiki/View.aspx?title=custom%20skins&version=7).
