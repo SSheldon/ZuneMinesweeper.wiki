@@ -1,7 +1,7 @@
 **Project Description**
 Zune Minesweeper is, oddly enough, a minesweeper clone for the Zune. It's Minesweeper! Developed by CouchPotato99.
 
-Version 3.1 was just released! Check it out [here](releases/tag/v3.1)!
+Version 3.1 was just released! Check it out [here](../releases/tag/v3.1)!
 
 ![](wiki/img/main_menu.png)
 ![](wiki/img/big_field.png)
