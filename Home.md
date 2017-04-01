@@ -22,6 +22,6 @@ Note: Versions of Zune Minesweeper prior to version 3.0 were developed in the XN
 
 [Discuss Zune Minesweeper at ZuneBoards.](http://www.zuneboards.com/forums/showthread.php?t=27191)
 
-{video:url=http://www.youtube.com/watch?v=oovJyuKjrLk,type=youtube}
+[Watch what "This Week on Channel 9" has to say about Zune Minesweeper.](http://www.youtube.com/watch?v=oovJyuKjrLk)
 
 [See what Coding4Fun has to say about Zune Minesweeper.](http://blogs.msdn.com/coding4fun/archive/2008/07/11/8718875.aspx)
