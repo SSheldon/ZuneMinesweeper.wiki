@@ -3,7 +3,9 @@ Zune Minesweeper is, oddly enough, a minesweeper clone for the Zune. It's Minesw
 
 Version 3.1 was just released! Check it out [release:here](18943)!
 
-![](Home_main_menu.png) ![](Home_big_field.png) ![](Home_fail.png)
+![](Screenshots/main_menu.png)
+![](Screenshots/big_field.png)
+![](Screenshots/fail.png)
 
 [For more screenshots, click here.](Screenshots)
 
