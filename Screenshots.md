@@ -1,23 +1,23 @@
-![](Screenshots/best_times.png)
-![](Screenshots/big_field.png)
-![](Screenshots/custom_game.png)
-![](Screenshots/fail.png)
-![](Screenshots/gameplay.png)
-![](Screenshots/main_menu.png)
-![](Screenshots/new_game.png)
-![](Screenshots/options.png)
-![](Screenshots/skin_selector.png)
-![](Screenshots/win.png)
+![](img/best_times.png)
+![](img/big_field.png)
+![](img/custom_game.png)
+![](img/fail.png)
+![](img/gameplay.png)
+![](img/main_menu.png)
+![](img/new_game.png)
+![](img/options.png)
+![](img/skin_selector.png)
+![](img/win.png)
 
 # Classic skin
-![](Screenshots/gameplay_classic.png)
-![](Screenshots/main_menu_classic.png)
+![](img/gameplay_classic.png)
+![](img/main_menu_classic.png)
 
 # Gray skin
-![](Screenshots/gameplay_gray.png)
+![](img/gameplay_gray.png)
 
 # Black skin
-![](Screenshots/gameplay_black.png)
+![](img/gameplay_black.png)
 
 # Skinfo creator
-![](Screenshots/skinfo_creator.png)
+![](img/skinfo_creator.png)
